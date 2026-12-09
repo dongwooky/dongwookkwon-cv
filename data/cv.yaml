@@ -46,7 +46,7 @@ summary_short: >-
 experience:
   - role: AI Engineer, Intelligent Agent Technology Team
     role_short: AI Engineer, Intelligent Agent Tech Team
-    org: Suresoft Technologies
+    org: Suresofttech Inc.
     location: Seongnam-si, Korea
     location_short: Seongnam, Korea
     start: Dec. 2025
@@ -100,8 +100,8 @@ experience:
 
 # ---------------------------------------------------------------------------
 education:
-  - degree: Master of Science in Computer Engineering
-    degree_short: M.S. in Computer Engineering
+  - degree: Master of Engineering in Computer Engineering
+    degree_short: M.Eng. in Computer Engineering
     org: Kwangwoon University
     location: Seoul, Korea
     start: Mar. 2024
@@ -120,8 +120,8 @@ education:
     gpa_compact: 3.68 / 4.0
     notes: Mechanical and Industrial Engineering.
 
-  - degree: Bachelor of Science in Electronics and Communications Engineering
-    degree_short: B.S. in Electronics and Communications Engineering
+  - degree: Bachelor of Engineering in Electronics and Communication Engineering
+    degree_short: B.Eng. in Electronics and Communication Engineering
     org: Kwangwoon University
     location: Seoul, Korea
     start: Mar. 2019

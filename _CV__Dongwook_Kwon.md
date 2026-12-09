@@ -16,7 +16,7 @@ Highly accomplished AI Research Engineer specializing in Large Language Model (L
 
 ## Experience
 
-### Suresoft Technologies — Seongnam-si, Korea
+### Suresofttech Inc. — Seongnam-si, Korea
 **AI Engineer, Intelligent Agent Technology Team** *(Dec. 2025 – Present)*
 - Developing an AI validation system utilizing AI agent–based architectures for enterprise model verification.
 - Designing autonomous and collaborative AI agents that verify and evaluate machine-learning models at scale.
@@ -42,7 +42,7 @@ Highly accomplished AI Research Engineer specializing in Large Language Model (L
 ## Education
 
 ### Kwangwoon University — Seoul, Korea
-**Master of Science in Computer Engineering** *(Mar. 2024 – Feb. 2026)*
+**Master of Engineering in Computer Engineering** *(Mar. 2024 – Feb. 2026)*
 - GPA: 4.33/4.5 (98.1%)
 
 ### University of Toronto — Toronto, ON, Canada
@@ -50,7 +50,7 @@ Highly accomplished AI Research Engineer specializing in Large Language Model (L
 - GPA: 3.68/4.0
 
 ### Kwangwoon University — Seoul, Korea
-**Bachelor of Science in Electronics and Communications Engineering** *(Mar. 2019 – Feb. 2024)*
+**Bachelor of Engineering in Electronics and Communication Engineering** *(Mar. 2019 – Feb. 2024)*
 - GPA: 3.41/4.5 (88.1%)
 
 ---
